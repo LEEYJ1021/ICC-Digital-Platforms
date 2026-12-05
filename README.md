@@ -1,3 +1,10 @@
+> **Update (revision R1, ECRA-D-26-01574).** The analysis accompanying the revised manuscript is in
+> [`revision_r1/`](revision_r1/) (code, input data, results, logs; release tag `v2.0-revision`).
+> The revised paper uses a single-bandwidth GWR with coordinate-permutation inference, nested OLS
+> specifications and a scale-matched GWR-SHAP decomposition. The earlier MGWR outputs in
+> `STAGE 3&4_outputs/` and `Code.ipynb` correspond to the first submission and are retained for
+> transparency only; they are superseded by `revision_r1/`.
+
 # Information-Context Complementarity in Digital Platforms
 ### Spatially Heterogeneous Effects of Amenity Bundles on Short-Term Rental Pricing
 
