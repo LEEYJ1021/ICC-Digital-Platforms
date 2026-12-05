@@ -299,11 +299,3 @@ Approximate run time on a 24-thread workstation: the main specification and the 
 
 - Listing, review, calendar and neighbourhood files are from [Inside Airbnb](http://insideairbnb.com/get-the-data/) (Hong Kong), distributed under a Creative Commons license. Please consult Inside Airbnb for the terms and the snapshot date.
 - Code in this repository is released under the MIT License.
-
-## 9. Citation
-
-If you use this code or these results, please cite the associated article:
-
-> Lee, Y.-J. *Information-Context Complementarity in Digital Platforms: Spatially Heterogeneous Associations of Amenity Bundles with Short-Term Rental Pricing.* Manuscript, 2026.
-
-**Contact:** Yong-Jae Lee, yj11021@hanyang.ac.kr · ORCID 0000-0002-7664-8001
