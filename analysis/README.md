@@ -1,4 +1,4 @@
-# Revision R1 (ECRA-D-26-01574): analysis scripts, data and outputs
+# Revision : analysis scripts, data and outputs
 
 The scripts read their inputs (`listings_Add_Amenity.xlsx`, `listings.csv`, `reviews.csv`) from the
 working directory, so copy the files in `data/` next to the scripts (or run from a folder that contains both).
