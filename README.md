@@ -7,8 +7,6 @@
 
 Technical documentation, code, input data and result files for the study **"Information-Context Complementarity in Digital Platforms: Spatially Heterogeneous Associations of Amenity Bundles with Short-Term Rental Pricing."**
 
-All estimates in this repository are **associations** from a cross-sectional, single-market sample. They should not be read as causal effects.
-
 ---
 
 ## 1. Overview
