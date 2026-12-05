@@ -1,0 +1,4 @@
+﻿model,spatial_block_cv_R2
+XGB_no_coords,0.58090865794707
+XGB_with_coords,0.5958126997184219
+OLS,0.5280814951009642

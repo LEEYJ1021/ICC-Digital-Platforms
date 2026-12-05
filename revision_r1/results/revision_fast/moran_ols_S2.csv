@@ -1,0 +1,3 @@
+model,I,p
+log_price OLS S2,0.18122840582907854,0.001
+rating OLS S2 controls,0.010784479702456601,0.108

@@ -1,0 +1,40 @@
+N=2927  X_cols(21): ['log_accommodates', 'log_bedrooms', 'host_is_superhost', 'Profile_Category_Accessibility_Count', 'Profile_Category_Bathroom_Personal_Count', 'Profile_Category_Bedding_Comfort_Count', 'Profile_Category_Business_Work_Count', 'Profile_Category_Climate_Control_Count', 'Profile_Category_Essential_Tech_Count', 'Profile_Category_Kitchen_Dining_Count', 'Profile_Category_Outdoor_Recreation_Count', 'Profile_Category_Safety_Security_Count', 'Profile_Category_Transportation_Count', 'room_type_Private room', 'log_n_reviews', 'log_rev_per_month', 'bedrooms_missing', 'dist_cbd_km', 'log_density_1km', 'room_type_Other_room', 'Profile_Category_Other_Count']
+Other cols: ['Profile_Category_Other_Count']
+grid clusters: 1km=209, 2km=129
+민감도 사양: 17개 변수 (제외: ['Profile_Category_Business_Work_Count', 'bedrooms_missing', 'dist_cbd_km', 'room_type_Other_room'])
+bw=311.0, AICc=5409.0, R2=0.744
+                         var baseline  r_total  r_main  r_hetero     lo    hi  sd_raw  p_perm  is_bundle  q_bundles
+            log_accommodates      OLS    0.865   0.949     0.239  0.119 0.352   0.205   0.005      False        NaN
+            log_accommodates  GWRmean    0.865   0.949     0.231  0.119 0.360   0.205   0.005      False        NaN
+                log_bedrooms      OLS    0.822   0.961     0.175 -0.018 0.358   0.256   0.005      False        NaN
+                log_bedrooms  GWRmean    0.822   0.961     0.137 -0.001 0.274   0.256   0.005      False        NaN
+           host_is_superhost      OLS    0.276  -0.696     0.316  0.108 0.557   0.116   0.265      False        NaN
+           host_is_superhost  GWRmean    0.276   0.696     0.184 -0.085 0.399   0.116   0.265      False        NaN
+               Accessibility      OLS    0.010  -0.150     0.434  0.230 0.583   0.156   0.005       True      0.030
+               Accessibility  GWRmean    0.010   0.150    -0.017 -0.221 0.194   0.156   0.005       True        NaN
+           Bathroom_Personal      OLS    0.030  -0.083     0.145  0.072 0.240   0.038   0.125       True      0.161
+           Bathroom_Personal  GWRmean    0.030  -0.083     0.037 -0.002 0.086   0.038   0.125       True        NaN
+             Bedding_Comfort      OLS    0.104   0.248     0.054 -0.108 0.201   0.055   0.050       True      0.113
+             Bedding_Comfort  GWRmean    0.104   0.248     0.056 -0.115 0.208   0.055   0.050       True        NaN
+             Climate_Control      OLS    0.134   0.367     0.085 -0.043 0.227   0.060   0.070       True      0.126
+             Climate_Control  GWRmean    0.134   0.367     0.083 -0.044 0.223   0.060   0.070       True        NaN
+              Essential_Tech      OLS    0.637   0.791     0.406  0.161 0.572   0.125   0.010       True      0.030
+              Essential_Tech  GWRmean    0.637   0.791     0.190  0.124 0.302   0.125   0.010       True        NaN
+              Kitchen_Dining      OLS    0.073   0.126    -0.016 -0.109 0.083   0.033   0.125       True      0.161
+              Kitchen_Dining  GWRmean    0.073   0.126     0.027 -0.081 0.154   0.033   0.125       True        NaN
+          Outdoor_Recreation      OLS    0.806   0.949     0.036 -0.121 0.191   0.134   0.010       True      0.030
+          Outdoor_Recreation  GWRmean    0.806   0.949     0.115 -0.102 0.334   0.134   0.010       True        NaN
+             Safety_Security      OLS    0.292  -0.122     0.425  0.293 0.516   0.055   0.250       True      0.250
+             Safety_Security  GWRmean    0.292   0.122     0.276  0.103 0.417   0.055   0.250       True        NaN
+              Transportation      OLS    0.323  -0.716     0.471  0.309 0.617   0.108   0.185       True      0.208
+              Transportation  GWRmean    0.323   0.716     0.231  0.080 0.369   0.108   0.185       True        NaN
+      room_type_Private room      OLS    0.840   0.946     0.495  0.161 0.668   0.229   0.005      False        NaN
+      room_type_Private room  GWRmean    0.840   0.946     0.392  0.231 0.495   0.229   0.005      False        NaN
+               log_n_reviews      OLS    0.193   0.584     0.031 -0.024 0.074   0.055   0.015      False        NaN
+               log_n_reviews  GWRmean    0.193   0.584     0.040 -0.031 0.094   0.055   0.015      False        NaN
+           log_rev_per_month      OLS    0.629   0.804     0.057 -0.006 0.156   0.173   0.005      False        NaN
+           log_rev_per_month  GWRmean    0.629   0.804     0.066 -0.004 0.160   0.173   0.005      False        NaN
+             log_density_1km      OLS    0.327   0.352     0.268  0.183 0.395   0.488   0.005      False        NaN
+             log_density_1km  GWRmean    0.327   0.352     0.526  0.415 0.761   0.488   0.005      False        NaN
+Profile_Category_Other_Count      OLS    0.562   0.849     0.334  0.148 0.503   0.017   0.140      False        NaN
+Profile_Category_Other_Count  GWRmean    0.562   0.849     0.265  0.085 0.434   0.017   0.140      False        NaN
