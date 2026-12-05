@@ -6,7 +6,7 @@ ns = {"__name__": "icc_pre"}
 exec(compile(src.split("status = []")[0], "icc_fast_prefix", "exec"), ns)   # 데이터/통제변수 정의만 재사용
 df, X_cols, cats, g2, short, Y, sm, M = (ns[k] for k in ["df", "X_cols", "cats", "g2", "short", "Y", "sm", "M"])
 from statsmodels.stats.multitest import multipletests
-OUT = "revision_decomp999"; os.makedirs(OUT, exist_ok=True)
+OUT = "gwr_shap_decomposition"; os.makedirs(OUT, exist_ok=True)
 NPERM = int(os.environ.get("NPERM", 99)); NB = int(os.environ.get("NBOOT", 300)); NJ = int(os.environ.get("NJ", 8))
 bh = lambda p: multipletests(np.asarray(p, float), method="fdr_bh")[1]
 def sv(d, n): d.to_csv(f"{OUT}/{n}", index=False, encoding="utf-8-sig"); print(f"  -> {OUT}/{n}", flush=True)
@@ -73,4 +73,4 @@ v["q_bh_all"] = bh(v.p_perm); v["q_bh_bundles"] = np.nan
 m = v.is_bundle.values; v.loc[m, "q_bh_bundles"] = bh(v.loc[m, "p_perm"])
 sv(v, "gwr_coef_variability_perm.csv"); print(v.round(4).to_string(index=False))
 print(f"  p 하한 = {1/(1+NPERM):.4f}. 좌표를 섞어 공간구조를 제거한 귀무분포 대비 국소 계수 SD가 큰지 본 것(Leung F검정이 아님).", flush=True)
-open("DECOMP999_DONE.txt", "w").write("done\n")
+open("DECOMP_DONE.txt", "w").write("done\n")

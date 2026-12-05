@@ -5,7 +5,7 @@ grid clusters: 1km=209, 2km=129
   bw=407.0, AICc=5212.6
 
 === H4 분해 ===
-  -> revision_decomp999/h4_decomposition.csv
+  -> gwr_shap_decomposition/h4_decomposition.csv
                          var  r_total  r_main  r_hetero  het_lo  het_hi  sd_local_beta  is_bundle
             log_accommodates    0.903   0.955     0.292   0.114   0.400          0.156      False
                 log_bedrooms    0.809   0.964     0.047  -0.131   0.173          0.208      False
@@ -83,7 +83,7 @@ Profile_Category_Other_Count    0.621   0.838     0.279   0.091   0.485         
   940/999
   960/999
   980/999
-  -> revision_decomp999/gwr_coef_variability_perm.csv
+  -> gwr_shap_decomposition/gwr_coef_variability_perm.csv
                          var  sd_std_units  sd_raw  p_perm  is_bundle  q_bh_all  q_bh_bundles
             log_accommodates        0.1307  0.1556   0.001      False    0.0030           NaN
                 log_bedrooms        0.1098  0.2082   0.001      False    0.0030           NaN

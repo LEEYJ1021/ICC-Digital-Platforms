@@ -6,7 +6,7 @@ import statsmodels.api as sm
 from statsmodels.stats.multitest import multipletests
 import icc_revision_analysis as M
 
-NJ = 20; OUT = "revision_fast"; os.makedirs(OUT, exist_ok=True)
+NJ = 20; OUT = "main_specification"; os.makedirs(OUT, exist_ok=True)
 Y = M.CFG["Y"]; G = {}
 PAPER = {"Business_Work": -0.0513, "Transportation": 0.0140, "Safety_Security": 0.0048, "Accessibility": 0.0348,
          "Essential_Tech": 0.0374, "Kitchen_Dining": 0.0676, "Bathroom_Personal": 0.0274,

@@ -5,7 +5,7 @@ ns = {"__name__": "icc_pre"}
 exec(compile(src.split("status = []")[0], "icc_fast_prefix", "exec"), ns)
 df, X_cols, cats, g2, short, Y, sm, M = (ns[k] for k in ["df", "X_cols", "cats", "g2", "short", "Y", "sm", "M"])
 from statsmodels.stats.multitest import multipletests
-OUT = "revision_sens"; os.makedirs(OUT, exist_ok=True)
+OUT = "sensitivity"; os.makedirs(OUT, exist_ok=True)
 NPERM = int(os.environ.get("NPERM", 199)); NJ = int(os.environ.get("NJ", 8))
 from mgwr.gwr import GWR
 from mgwr.sel_bw import Sel_BW
